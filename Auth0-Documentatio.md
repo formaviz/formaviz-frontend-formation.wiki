@@ -132,14 +132,14 @@ Formaviz :
 
 Ces rôles sont à transmettre à l’API en format JSON :
 
-![https://lh5.googleusercontent.com/gJj1KP-BkKUlRjsjyywO7S44HWiXkvNzr1KBhgB13L_DgjV-WU25ND8iyIY3Gu9aTy4cNItqeFu02vytKuVClz3MGvBk83QwkLWhGk6Emev-CQNlB03LDPCZuAbISzFuxpB54mUY](media/0fe2c106c03f593c5c17ddfc2fa604b6.png)
+![](https://lh5.googleusercontent.com/gJj1KP-BkKUlRjsjyywO7S44HWiXkvNzr1KBhgB13L_DgjV-WU25ND8iyIY3Gu9aTy4cNItqeFu02vytKuVClz3MGvBk83QwkLWhGk6Emev-CQNlB03LDPCZuAbISzFuxpB54mUY)
 
 6.  *Les niveaux de sécurité adoptés*
 
 Dans le cadre des gestions des mots de passe, trois niveaux de sécurité ont été
 mis en place  :
 
-![https://lh6.googleusercontent.com/7iRv1YKM0Vp5BvtL9Z33tikdR3x7lVZ0fa3WFpicNl7GkoYuy46DZZD5gw6KCoYwXZQSejNIRINi_7eVuOrGp3h5Vt9Hue-s2czPPs4C0JxQslBsYHU-rgSPdqGg7xN1dznUgxEE](media/c37ccfb16974650c2a1259b7eef8c610.png)
+![](https://lh6.googleusercontent.com/7iRv1YKM0Vp5BvtL9Z33tikdR3x7lVZ0fa3WFpicNl7GkoYuy46DZZD5gw6KCoYwXZQSejNIRINi_7eVuOrGp3h5Vt9Hue-s2czPPs4C0JxQslBsYHU-rgSPdqGg7xN1dznUgxEE)
 
 Nous avons également limité le nombre des mots de passe réutilisable en
 historisant les 5 derniers mots de passe renseignés par utilisateur.
